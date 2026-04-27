@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Game</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <!-- div container -->
+  <div class="container">
+    <!-- div for the home display -->
+    <div class="screen active" id="start-screen">
+      <h1>Quiz Here!</h1>
+      <p>you have to get 5 out of 5 correct in this quiz, if you don't, you are dumb</p>
+      <button id="start-btn">
+        start 
+      </button>
+    </div>
+
+    <!-- div for the quiz question -->
+    <div  class="screen" id="quiz-screen">
+      <!-- div quiz header -->
+      <div class="quiz-header">
+        <h2 id="question-text">Question goes here</h2>
+        <!-- div info quiz -->
+        <div class="quiz-info">
+          <p>
+            question <span id="current-question">1</span> of <span id="total-question">5</span>
+          </p>
+
+          <p>
+            score <span id="score">0</span>
+          </p>
+        </div>
+      </div>
+
+        <!-- div for option -->
+      <div class="option-container" id="option-container">
+       
+      </div>
+
+        <!-- div for progress -->
+      <div class="progress-bar">
+          <div class="progress" id="progress">
+
+          </div>
+      </div>
+    </div>
+
+    <!-- div final quiz -->
+    <div class="screen" id="result-screen">
+      <h1>Quiz Result</h1>
+        <!-- div result Info -->
+        <div class="result-info">
+          <p>
+            Your scored <span id="final-score">0</span> ot ouf <span id="max-score">5</span>
+          </p>
+          <!-- div result message -->
+          <div id="result-message">
+            Good Job!
+          </div>
+        </div>
+
+        <button id="restart-btn">
+          Restart Quiz
+        </button>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
